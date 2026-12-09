@@ -1,0 +1,4 @@
+resolved_at: '2026-12-09T17:31:15Z'
+modules:
+- source_module: oauth
+  utilities: []
